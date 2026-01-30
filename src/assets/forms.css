@@ -1,0 +1,203 @@
+form{
+    padding: 0 24px;
+}
+
+.form_fieldset{
+    border: 0;
+    margin: 24px 0 16px;
+}
+
+.form_group{
+    margin-bottom: 22px;
+}
+.profile h3{
+    margin: 14px 0;
+    font-size: calc(32px * 0.66);
+}
+
+.form_label{
+    display: block;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 6px;
+}
+
+.form_input{
+    padding: 1em;
+    width: 100%;
+    appearance: none;
+    -webkit-appearance: none;
+    border: 1px solid #a9acb5;
+    border-radius: 6px;
+    background-clip: border-box;
+    background-color: #fff;
+}
+
+input.checkbox_box {
+    margin: 0;
+    opacity: .01;
+}
+
+.checkbox_main {
+    position: relative;
+    display: block;
+    width: 100%;
+    margin: 0;
+    text-align: start;
+}
+
+.checkbox_main {
+    font-size: 70%;
+}
+
+.checkbox_box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 22px;
+    height: 22px;
+    margin: 0;
+    cursor: pointer;
+}
+
+.checkbox_background {
+    border: 1px solid #a9acb5;
+    border-radius: 6px;
+    background-color: #fff;
+}
+
+input.checkbox_box:checked+.checkbox_background+.checkbox_icon {
+    top: 5px;
+    left: 4px;
+    width: 14px;
+    height: 8px;
+    border-bottom: 2px solid #323b41;
+    border-left: 2px solid #323b41;
+    transform: rotate(-45deg);
+}
+
+.checkbox_label {
+    display: block;
+    padding: 2px 0 0 34px;
+    cursor: pointer;
+    text-align: start;
+}
+
+.checkbox_label p {
+    margin: 0 0 6px;
+}
+
+input:read-only, textarea:read-only {
+    background-color: #f9f9f9;
+    box-shadow: none;
+}
+
+.profile_settings__form hr {
+    margin: 32px -32px;
+}
+
+hr {
+    height: 1px;
+    border: 0;
+    margin: 18px 0;
+    background-color: #eee;
+}
+
+.form__helper-note{
+    display: inline-block;
+    margin: 4px;
+    font-weight: 400;
+    line-height: 1.45;
+    font-size: calc(14px * .9);
+}
+
+.btn {
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+    overflow: hidden;
+    padding: 1em 2.8em;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    -webkit-appearance: none;
+    background-clip: border-box;
+    background-origin: border-box;
+    background-size: cover;
+    box-shadow: 0 0 0;
+    cursor: pointer;
+    font-weight: 400;
+    letter-spacing: .04em;
+    line-height: 1.45;
+    text-align: center;
+    text-decoration: none;
+    touch-action: manipulation;
+    transition: opacity .2s linear, color .2s linear;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    vertical-align: middle;
+    will-change: opacity;
+}
+
+.btn.-s--compact-large {
+    display: block;
+    width: 100%;
+}
+
+.btn--default, .btn--default:hover {
+    color: #ffff;
+}
+
+.btn--default {
+    background-color: #323b41;
+}
+
+.btn--default, .btn--default:hover {
+    color: #fff;
+}
+
+.btn:hover {
+    opacity: .6;
+    text-decoration: none;
+}
+
+.form_field {
+    position: relative;
+}
+
+.form_field-addonAfter {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    right: .4em;
+    display: inline-block;
+    border-radius: 6px;
+    font-size: 12px;
+    pointer-events: none;
+    transform: translateY(-50%);
+}
+
+button, .form_field-addonAfter label {
+    position: relative;
+    display: inline-block;
+    padding: 8px;
+    margin-top: 2px;
+    cursor: pointer;
+}
+
+.i-svg {
+    position: relative;
+    top: -.04em;
+    color: currentcolor;
+    line-height: 1;
+}
+
+.i-svg, .i-txt {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.form_field-addonAfter svg {
+    color: #e7e9e9;
+}
